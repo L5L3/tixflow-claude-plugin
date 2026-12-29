@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tixflow": {
+      "type": "http",
+      "url": "https://tixflow.org/mcp"
+    }
+  }
+}

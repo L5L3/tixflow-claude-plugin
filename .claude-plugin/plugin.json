@@ -1,0 +1,19 @@
+{
+  "name": "tixflow",
+  "displayName": "TixFlow",
+  "version": "1.0.0",
+  "description": "Set up and manage your TixFlow events from Claude: event drafts, ticket types, promo codes, seating plans and sales figures.",
+  "author": {
+    "name": "L5L3 s.r.o.",
+    "email": "support@tixflow.org",
+    "url": "https://tixflow.org"
+  },
+  "homepage": "https://tixflow.org/en/features/ai-assistant-mcp",
+  "license": "MIT",
+  "keywords": ["events", "ticketing", "event management", "seating plans", "sales reports"],
+  "icon": "./logo.png",
+  "documentationUrl": "https://tixflow.org/en/help/ai-assistant",
+  "supportUrl": "https://tixflow.org/en/help/ai-assistant",
+  "privacyPolicyUrl": "https://tixflow.org/en/privacy",
+  "termsOfServiceUrl": "https://tixflow.org/en/terms"
+}
